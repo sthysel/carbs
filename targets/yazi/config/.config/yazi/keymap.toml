@@ -1,31 +1,31 @@
 [[mgr.prepend_keymap]]
 on = ["w", "a"]
-run = 'shell -- mv "$@" ~/wallpaper/'
+run = 'shell -- mv %s ~/wallpaper/'
 desc = "wallpaper: Move file(s) to wallpaper collection"
 
 [[mgr.prepend_keymap]]
 on = ["m", "m"]
-run = 'shell -- mv "$@" ~/memes/'
+run = 'shell -- mv %s ~/memes/'
 desc = "memes: Move file(s) to memes collection"
 
 [[mgr.prepend_keymap]]
 on   = [ "b", "i" ]
-run  = 'shell --block -- beet import "$@"'
+run  = 'shell --block -- beet import %s'
 desc = "beets: Import selected directory/file to beets library"
 
 [[mgr.prepend_keymap]]
 on   = [ "b", "r" ]
-run  = 'shell --block -- beet remove -d -a "$@"'
+run  = 'shell --block -- beet remove -d -a %s'
 desc = "beets: Remove album from beets library"
 
 [[mgr.prepend_keymap]]
 on   = [ "b", "f" ]
-run  = 'shell --block -- beet fingerprint "$@"'
+run  = 'shell --block -- beet fingerprint %s'
 desc = "beets: Fingerprint folder"
 
 [[mgr.prepend_keymap]]
 on   = [ "b", "l" ]
-run  = 'shell --block -- mv -t /run/media/thys/crochet/music-later -- "$@"'
+run  = 'shell --block -- mv -t /run/media/thys/crochet/music-later -- %s'
 desc = "beets: Move selected file(s)/directory(ies) to music-later"
 
 

@@ -4,7 +4,7 @@ linemode = "size"
 
 [opener]
 video = [
-    { run = 'mpv "$@"', orphan = true, desc = "Play with mpv" },
+    { run = 'mpv %s', orphan = true, desc = "Play with mpv" },
 ]
 
 [open]
