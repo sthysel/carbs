@@ -1,3 +1,14 @@
 * kitty config
 
 kitty terminal the way I like it
+
+** Default terminal
+
+Launchers that use GLib, for example rofi drun, ignore the =terminal= option of
+rofi. GLib starts a desktop entry with =Terminal=true= through
+=xdg-terminal-exec=. If =xdg-terminal-exec= is not installed, GLib starts the
+entry in =xterm=, and the Nerd Font icons do not show.
+
+This target installs =xdg-terminal-exec= and links
+=~/.config/xdg-terminals.list=. This file sets =kitty.desktop= as the preferred
+terminal.

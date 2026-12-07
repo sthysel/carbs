@@ -1,0 +1,4 @@
+# Preferred terminal for xdg-terminal-exec. GLib (and with it rofi drun) starts
+# Terminal=true desktop entries through xdg-terminal-exec, and falls back to
+# xterm when it is not installed.
+kitty.desktop
