@@ -1,3 +1,6 @@
 * bootstrap
 
 Install the basic tools I don't necessary want to have individual targets for.
+
+On Arch, the post hook enables =paccache.timer=. The timer removes old package
+versions from =/var/cache/pacman/pkg= each week and keeps the last 3 versions.

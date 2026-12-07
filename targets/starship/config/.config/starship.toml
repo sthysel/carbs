@@ -10,6 +10,12 @@ add_newline = true
 # Timeout for starship to scan files (milliseconds)
 scan_timeout = 30
 
+# Timeout for commands that starship runs (milliseconds). The default is 500.
+# Starship runs git with optional locks off, so git status never refreshes a
+# stale index. In a repo with large tracked files, each prompt then rehashes them.
+# A plain `git status` refreshes the index and removes the delay.
+command_timeout = 3000
+
 # Format configuration - what gets displayed and in what order
 format = """
 [┌─](bold green)\

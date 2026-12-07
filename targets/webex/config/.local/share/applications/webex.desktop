@@ -1,5 +1,5 @@
 [Desktop Entry]
-Version=46.8.0.35631
+Version=46.10.0.36183
 Name=Webex
 Comment=Webex
 Exec=/opt/Webex/bin/CiscoCollabHost %U
