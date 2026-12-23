@@ -149,3 +149,6 @@ includeIssuesSection = false
 
 [submodule]
 recurse = true
+[credential "https://gitlab.com"]
+	helper =
+	helper = !glab auth git-credential

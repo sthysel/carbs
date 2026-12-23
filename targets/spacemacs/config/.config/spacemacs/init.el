@@ -594,8 +594,8 @@ If you are unsure, try setting them in `dotspacemacs/user-config' first."
     (add-to-list 'warning-suppress-types '(treesit))
 
     ;; Ensure just files are recognized
-    (add-to-list 'auto-mode-alist '("\\.just\\'" . just-mode))
-    (add-to-list 'auto-mode-alist '("/just\\.d/.*\\'" . just-mode))
+    (add-to-list 'auto-mode-alist '("\\.just\\'" . just-ts-mode))
+    (add-to-list 'auto-mode-alist '("/just\\.d/.*\\'" . just-ts-mode))
     )
 
 (defun dotspacemacs/user-config ()
@@ -685,6 +685,9 @@ before packages are loaded."
 
     ;; Wider treemacs window
     (setq treemacs-width 50)
+
+    ;; The upstream just layer does not start LSP
+    (add-hook 'just-ts-mode-hook #'lsp-deferred)
 
     ;; lsp
     (with-eval-after-load 'lsp-mode
